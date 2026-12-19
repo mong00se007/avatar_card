@@ -1,3 +1,13 @@
+<p>
+<img src="https://github.com/mong00se007/avatar_card/blob/main/images/1.png" width="330">
+<img src="https://github.com/mong00se007/avatar_card/blob/main/images/2.png" width="330">
+</p>
+<p>
+<img src="https://github.com/mong00se007/avatar_card/blob/main/images/3.png" width="330">
+<img src="https://github.com/mong00se007/avatar_card/blob/main/images/4.png" width="330">   
+</p>
+
+
 # Robo Avatar Card
 
 An animated RoboEyes-style voice-satellite avatar for Home Assistant dashboards.
