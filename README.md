@@ -16,6 +16,8 @@ style variants, a lip-synced mouth engine, word-triggered eye expressions,
 weather-entity eyes, seasonal frame themes, a house easter egg, auto-sleep,
 an automation event bridge and arrival greetings.
 
+This avatar has been vibe coded completely locally, with Qwen4-35B-A3B on a strix halo
+
 **Requires Home Assistant 2026.12+** (for the native `ha-camera-player` feed;
 older versions automatically fall back to snapshot polling).
 
